@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hflabs-tables",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["node_modules/vite/dist/node/cli.js", "--port", "5173"],
+      "port": 5173
+    }
+  ]
+}
